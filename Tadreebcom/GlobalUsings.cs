@@ -1,0 +1,17 @@
+﻿global using Application.Common.Constants;
+global using Application.Common.Models;
+global using Application.Features.Account;
+global using Application.Features.Admin;
+global using Application.Features.Applications;
+global using Application.Features.Auth;
+global using Application.Features.Companies;
+global using Application.Features.Internships;
+global using Application.Features.SavedInternships;
+global using Application.Features.Students;
+global using Application.Interfaces;
+global using Microsoft.AspNetCore.Authorization;
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.AspNetCore.RateLimiting;
+global using Tadreebcom.Controllers.Contracts;
+global using Tadreebcom.Options;
+global using static Microsoft.AspNetCore.Http.StatusCodes;
